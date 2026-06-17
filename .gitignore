@@ -1,0 +1,20 @@
+# API Keys & Sensitive Config
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.gemini/
+
+# Node modules
+node_modules/
+
+# Assignment files, instructions & plans
+*.pdf
+*.xlsx
+*.sql
+sql_assignment_results.md
+Phase4_Implementation_Plan.md
+walkthrough.md
+task.md
+implementation_plan.md
